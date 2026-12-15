@@ -1,0 +1,108 @@
+
+---
+author: "Isaac Kwabena Yiadom Ampadu"
+
+format:
+  revealjs:
+    footer: '[github.com/isaacampa00](https://github.com/isaacampa00)&nbsp;&nbsp;&nbsp;'
+    theme: beige
+    css: presentation-style.css
+    preview-links: auto
+    link-external-newwindow: true
+    slide-number: c/t
+    chalkboard:
+      boardmarker-width: 2
+    mermaid:
+      theme: forest
+      fontSize: 10
+    embed-resources: true
+
+from: markdown+emoji
+
+execute:
+  echo: true
+---
+
+
+# PORTFOLIO AMPADU ISAAC 
+
+![Homepage of the website](./page-preview.png)
+
+## Overview
+
+***Portfolio*** is a website dedicated to promote the image of a model in the modelling industry
+
+This projects aims to present the talent in the best way possible to agencies and brands who could be interested in engaging a model for their campaigns
+
+
+
+## Content structure 
+The content is oganized in the following 4 sections:
+-Home
+-About
+-Portfolio
+-Contact
+
+### Home
+In this section i putted the main introducting picture, with the title and a wlcoming text to every user 
+
+### About
+Here you can find a small presntation of the subject
+
+### Portfolio 
+Here you can find the most rappresentative pictures of the model 
+
+### Contact
+I inserted a link which gives the possibility to contact directly our model in case of interest from an user 
+
+
+
+## Technologies used
+
+### HTML
+For structuring the website and its content.
+In the website structure you can find:
+- A navigation bar that leads you to the different sections of the website
+- Some *<section>* are used to organize each section of the website
+
+### CSS
+For styling the content and make the layout responsive.
+
+Class names are used for styling most of the content. *@media* rule is used to adapt the website's layout based on the viewer's resolution.
+
+
+### JavaScript
+For managinng interactions with the website, using cookies, and some little animations.
+
+- The [script file](https://github.com/isaacampa00/my-repository/blob/main/script.js) is used to manage  animations on the various sections.
+- The [cookie script](https://github.com/isaacampa00/my-repository/blob/main/cookies.js) manages the cookie used to personalize the web page with the user name input in the alert shown when the page loads.
+
+
+## Developement Process
+
+The making of this website took a few steps listed below
+
+- **Planning**: Decide what to put in the website, how to organize the content and defining the web page goal.
+- **Structure**: The first practical step was to start writing the markup code [HTML](https://github.com/isaacampa00/my-repository/blob/main/index.html) and put down the structure planned in the previous step
+- **Style**: I then styled the page before adding animation, starting with the first section, followed by the other ones.
+- **Animations**: Finally i added some animations to improve the page aesthetic
+- **Improvements**: At this point I realized that my page was not displayed correctly in a smaller landscape. I therefore managed to make it "Responsive" by adding the @media rule in the [style sheet](https://github.com/isaacampa00/my-repository/blob/main/style.js)
+
+## Challenges and Improvements
+The biggest challenge in the making of this website was the troubleshooting when some code didn's seem to work as expected.
+But with the aid of the "inspect" section of the browser, I managed to catch what was causing the issue and fix it.
+
+One of those fixes, as I earlier mentioned was to make the website responsive.
+
+
+## Lesson Learnt
+
+This project helped me understand:
+- How to structure a simple web page using HTML
+- How to Style the HTML page using CSS
+- How to Create simple animations handling HTML elements and their attributes using JavaScript
+- How to display a web page differently based on the client resolution.
+
+## Thank You
+
+Thank you for your attention.
