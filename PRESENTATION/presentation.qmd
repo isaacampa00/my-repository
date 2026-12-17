@@ -37,42 +37,45 @@ This projects aims to present the talent in the best way possible to agencies an
 
 
 ## Content structure 
-The content is oganized in the following 4 sections:
+The content is organized in the following 4 sections:
 -Home
 -About
 -Portfolio
 -Contact
 
 ### Home
-In this section i putted the main introducting picture, with the title and a wlcoming text to every user 
+This is the first page visitors see. It introduces the website and includes a main photograph.
+In this section i putted the main introducting picture, with the title and a welcoming text to every user 
 
 ### About
-Here you can find a small presntation of the subject
+Here you can find a small introduction of myself.
 
 ### Portfolio 
+This section contains a gallery of my professional photographs.
 Here you can find the most rappresentative pictures of the model 
 
 ### Contact
-I inserted a link which gives the possibility to contact directly our model in case of interest from an user 
+ This section allows visitors to contact me for professional opportunities. 
 
 
 
 ## Technologies used
 
 ### HTML
-For structuring the website and its content.
+ I used HTML to create the structure and the content of the website, such as titles, paragraphs, images and sections.
 In the website structure you can find:
 - A navigation bar that leads you to the different sections of the website
 - Some *<section>* are used to organize each section of the website
 
 ### CSS
-For styling the content and make the layout responsive.
+ I used CSS to control the appearance of the website, including colours, fonts, spacing, layout and image presentation.
 
 Class names are used for styling most of the content. *@media* rule is used to adapt the website's layout based on the viewer's resolution.
 
 
 ### JavaScript
-For managinng interactions with the website, using cookies, and some little animations.
+ I used a little JavaScript to add simple animations and make the website more interactive.
+
 
 - The [script file](https://github.com/isaacampa00/my-repository/blob/main/script.js) is used to manage  animations on the various sections.
 - The [cookie script](https://github.com/isaacampa00/my-repository/blob/main/cookies.js) manages the cookie used to personalize the web page with the user name input in the alert shown when the page loads.
@@ -103,6 +106,9 @@ This project helped me understand:
 - How to Create simple animations handling HTML elements and their attributes using JavaScript
 - How to display a web page differently based on the client resolution.
 
-## Thank You
+## Conclusion
 
-Thank you for your attention.
+In conclusion, I wanted to create a website that represents my professional identity as a commercial model.
+I tried to make it elegant, easy to navigate and visually attractive.
+This project helped me understand how HTML, CSS and JavaScript work together to create a website.
+Thank you for your attention!
