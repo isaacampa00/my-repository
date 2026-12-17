@@ -4,6 +4,9 @@ author: "Isaac Kwabena Yiadom Ampadu"
 
 format:
   revealjs:
+    navigation-mode: linear
+    controls: true
+    keyboard: true
     footer: '[github.com/isaacampa00](https://github.com/isaacampa00)&nbsp;&nbsp;&nbsp;'
     theme: beige
     css: presentation-style.css
@@ -23,92 +26,150 @@ execute:
   echo: true
 ---
 
-
-# PORTFOLIO AMPADU ISAAC 
+# PORTFOLIO
+## AMPADU ISAAC
 
 ![Homepage of the website](./page-preview.png)
 
-## Overview
+---
 
-***Portfolio*** is a website dedicated to promote the image of a model in the modelling industry
+## Project Overview
 
-This projects aims to present the talent in the best way possible to agencies and brands who could be interested in engaging a model for their campaigns
+This project consists of a personal portfolio website designed to showcase my identity and professional image as a commercial model.
 
+Its main purpose is to present my photographs and introduce my profile to modelling agencies, brands and potential clients.
 
+The website combines a clean design with simple navigation to create an elegant and professional online presence.
 
-## Content structure 
-The content is organized in the following 4 sections:
--Home
--About
--Portfolio
--Contact
+---
+
+## Website Structure
+
+The website is divided into four main sections, each with a specific purpose.
 
 ### Home
-This is the first page visitors see. It introduces the website and includes a main photograph.
-In this section i putted the main introducting picture, with the title and a welcoming text to every user 
+
+The homepage introduces the website through a main photograph, a title and a welcoming message.
 
 ### About
-Here you can find a small introduction of myself.
 
-### Portfolio 
-This section contains a gallery of my professional photographs.
-Here you can find the most rappresentative pictures of the model 
+This section provides a short personal introduction and presents my profile as a model.
+
+### Portfolio
+
+A gallery dedicated to showcasing my professional photographs and highlighting my modelling work.
 
 ### Contact
- This section allows visitors to contact me for professional opportunities. 
 
+A section that allows agencies, brands and potential clients to get in touch with me for professional opportunities.
 
+---
 
-## Technologies used
+## Technologies Used
 
-### HTML
- I used HTML to create the structure and the content of the website, such as titles, paragraphs, images and sections.
-In the website structure you can find:
-- A navigation bar that leads you to the different sections of the website
-- Some *<section>* are used to organize each section of the website
+The website was developed using three main web technologies:
 
-### CSS
- I used CSS to control the appearance of the website, including colours, fonts, spacing, layout and image presentation.
+- **HTML** – to build the structure and content.
+- **CSS** – to define the visual appearance and layout.
+- **JavaScript** – to add animations and interactive features.
 
-Class names are used for styling most of the content. *@media* rule is used to adapt the website's layout based on the viewer's resolution.
+Each technology plays a different role in creating the final website.
 
+---
 
-### JavaScript
- I used a little JavaScript to add simple animations and make the website more interactive.
+## HTML – Structure
 
+HTML was used to create the basic structure and content of the website.
 
-- The [script file](https://github.com/isaacampa00/my-repository/blob/main/script.js) is used to manage  animations on the various sections.
-- The [cookie script](https://github.com/isaacampa00/my-repository/blob/main/cookies.js) manages the cookie used to personalize the web page with the user name input in the alert shown when the page loads.
+In particular, I used it to create:
 
+- The navigation bar, which allows visitors to move between sections.
+- The different content sections of the website.
+- Titles, paragraphs and images.
+- The overall structure of each page.
 
-## Developement Process
+HTML provides the foundation on which the rest of the website is built.
 
-The making of this website took a few steps listed below
+---
 
-- **Planning**: Decide what to put in the website, how to organize the content and defining the web page goal.
-- **Structure**: The first practical step was to start writing the markup code [HTML](https://github.com/isaacampa00/my-repository/blob/main/index.html) and put down the structure planned in the previous step
-- **Style**: I then styled the page before adding animation, starting with the first section, followed by the other ones.
-- **Animations**: Finally i added some animations to improve the page aesthetic
-- **Improvements**: At this point I realized that my page was not displayed correctly in a smaller landscape. I therefore managed to make it "Responsive" by adding the @media rule in the [style sheet](https://github.com/isaacampa00/my-repository/blob/main/style.js)
+## CSS – Design
 
-## Challenges and Improvements
-The biggest challenge in the making of this website was the troubleshooting when some code didn's seem to work as expected.
-But with the aid of the "inspect" section of the browser, I managed to catch what was causing the issue and fix it.
+CSS was used to control the visual appearance of the website.
 
-One of those fixes, as I earlier mentioned was to make the website responsive.
+It allowed me to customize:
 
+- Colours, fonts and text styles.
+- Spacing and page layout.
+- Image sizes and positioning.
+- The overall appearance of the different sections.
 
-## Lesson Learnt
+I also used the `@media` rule to make the website responsive and adapt its layout to different screen sizes.
 
-This project helped me understand:
-- How to structure a simple web page using HTML
-- How to Style the HTML page using CSS
-- How to Create simple animations handling HTML elements and their attributes using JavaScript
-- How to display a web page differently based on the client resolution.
+---
+
+## JavaScript – Interactivity
+
+JavaScript was introduced to make the website more dynamic and interactive.
+
+I used it mainly for:
+
+- Adding simple animations to different sections.
+- Improving the user experience.
+- Managing the cookie feature, which personalizes the page using the visitor's name.
+
+The two JavaScript files have different purposes:
+
+- [script.js](https://github.com/isaacampa00/my-repository/blob/main/script.js) – manages the website animations.
+- [cookies.js](https://github.com/isaacampa00/my-repository/blob/main/cookies.js) – manages the personalized cookie feature.
+
+---
+
+## Development Process
+
+The development of the website involved several stages.
+
+1. **Planning:** defining the purpose of the website and deciding how to organize its content.
+2. **Structure:** creating the HTML structure and arranging the different sections.
+3. **Styling:** using CSS to define the layout, colours and visual identity.
+4. **Interactivity:** adding JavaScript animations and interactive features.
+5. **Improvements:** testing the website and making adjustments to improve its responsiveness.
+
+---
+
+## Challenges & Improvements
+
+One of the main challenges was troubleshooting issues that appeared during development.
+
+When some elements did not work as expected, I used the browser's Developer Tools to inspect the code and identify possible errors.
+
+Another important improvement was making the website responsive.
+
+I adjusted the layout using CSS media queries so that the content could be displayed correctly on different screen sizes.
+
+---
+
+## What I Learned
+
+Working on this project helped me develop a better understanding of web development.
+
+In particular, I learned how to:
+
+- Structure a website using HTML.
+- Style web pages using CSS.
+- Add simple animations and interactive features using JavaScript.
+- Adapt a website to different screen sizes.
+- Identify and solve problems using browser Developer Tools.
+
+---
 
 ## Conclusion
 
-In conclusion, I wanted to create a website that represents my professional identity as a commercial model.
-I tried to make it elegant, easy to navigate and visually attractive.
-This project helped me understand how HTML, CSS and JavaScript work together to create a website.
-Thank you for your attention!
+The main goal of this project was to create a website that represents my professional identity as a commercial model.
+
+I aimed to develop a platform that is elegant, visually appealing and easy to navigate.
+
+Through this experience, I gained practical knowledge of how HTML, CSS and JavaScript work together to create a website.
+
+# THANK YOU FOR YOUR ATTENTION!
+
+**Isaac Kwabena Yiadom Ampadu**
