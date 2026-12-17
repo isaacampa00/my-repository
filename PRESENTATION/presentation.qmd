@@ -15,7 +15,7 @@ format:
     mermaid:
       theme: forest
       fontSize: 10
-    embed-resources: true
+    embed-resources: false
 
 from: markdown+emoji
 
